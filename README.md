@@ -1,0 +1,3 @@
+# A small 2D arcade game: dodge falling asteroids with the arrow keys or by…
+
+This project's workspace is managed by PWR.
