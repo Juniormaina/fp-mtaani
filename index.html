@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>Asteroid Dodge</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #05061a; overscroll-behavior: none; }
+  body { display: flex; align-items: center; justify-content: center; position: relative; font-family: sans-serif; }
+  #game { display: block; touch-action: none; outline: none; }
+  #gameover { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center;
+    justify-content: center; gap: 16px; background: rgba(5, 6, 26, 0.75); color: #fff; text-align: center; }
+  #gameover[hidden] { display: none; }
+  #gameover h1 { margin: 0; font-size: 32px; }
+  #gameover p { margin: 0; font-size: 20px; }
+  #play-again { min-height: 48px; min-width: 160px; padding: 0 24px; font-size: 18px; border: 0;
+    border-radius: 8px; background: #6cf; color: #012; cursor: pointer; touch-action: manipulation; }
+</style>
+</head>
+<body>
+<canvas id="game" tabindex="0"></canvas>
+<div id="gameover" hidden>
+  <h1>Game over</h1>
+  <p>Score: <span id="final-score">0</span></p>
+  <button id="play-again" type="button">Play again</button>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
